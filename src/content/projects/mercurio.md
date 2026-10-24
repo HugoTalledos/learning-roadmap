@@ -4,7 +4,7 @@ description: "Agente de IA para automatizar procesos de búsqueda, clasificació
 status: "wip"
 repository: "https://github.com/HugoTalledos/job-search"
 startedAt: 2026-10-18
-updatedAt: 2026-10-18
+updatedAt: 2026-10-25
 technologies: ["Python", "FastAPI", "Firestore", "Cloud Storage", "Cloud Run", "Docker", "Telegram Bot API", "MCP", "OpenRouter", "Anthropic API"]
 featured: false
 difficulty: "advanced"
