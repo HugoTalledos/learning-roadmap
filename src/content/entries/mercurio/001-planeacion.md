@@ -1,6 +1,6 @@
 ---
 title: Paso uno - Diseño del agente
-date: 2026-07-05
+date: 2026-10-18
 project: "mercurio"
 category: "Diseño"
 tags: ["agentes-ia","arquitectura","langgraph","side-project"]
