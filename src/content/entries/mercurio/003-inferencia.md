@@ -1,6 +1,6 @@
 ---
 title: "El evaluador: Cómo piensa Mercurio"  
-date: 2026-12-20  
+date: 2026-12-21  
 project: "mercurio"  
 category: ""  
 tags: ["agentes-ia","arquitectura","langgraph","side-project"]  
